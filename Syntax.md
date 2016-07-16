@@ -1,3 +1,4 @@
+# Functions
 In DeviousYarn, everything is a function; strings are functions, numbers are functions, functions are functions, everything. Functions can be called in a multitude of ways. Lets make like Lindsay Lohan and run over them real quick.
 
 ### By Themselves
@@ -26,3 +27,15 @@ To set a variable, you have two main ways:
 `pirateSpeak = o:'ahoy!'`
 
 `set { pirateSpeak o:'ahoy!' }`
+
+# Strings
+As you've seen a bit earlier, DeviousYarn makes strings as easy as 123ABC. 
+There are two ways syntactically to write strings. 
+
+### Double Quotes
+A double quote allows you to start a string with a single quotation mark, and end it with a line break or an End of File, like this:
+* `"Mr.Jefferson says "Hello" to Jacob's friend.`
+
+### Single Quotes
+A single quote allows you to start a string which uses escapes, includes line breaks, and can only be ended by another unescaped single quote, like this:
+* `'Mr.Jefferson says "Hello" to Jacob\'s friend.'`
