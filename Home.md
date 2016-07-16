@@ -4,3 +4,6 @@ Welcome to the DeviousYarn documentation wiki!
 DeviousYarn is a computer language developed by Landon Powell for the purpose of 
 String Manipulation. The DeviousYarn interpreter lies somewhere on the line 
 between line editor and programming language interpreter.
+
+## Looking to learn DeviousYarn?
+Start here: https://github.com/LandonPowell/DeviousYarn/wiki/Syntax
