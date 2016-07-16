@@ -10,8 +10,6 @@ For the more conservative among us, functions can be called monogamously using t
 To call a monogamous function, simply type: 
 * `functionName:argument`
 
-You can't immediately nest two monogamous functions in the current implementation of DeviousYarn, such as `functionName:funcTwo:argument`, but you can nest a polygamous function within a monogamous function.
-
 ### With Multiple Arguments
 Functions can be called polygamously in a multitude of ways. 
 Here are a few examples:
