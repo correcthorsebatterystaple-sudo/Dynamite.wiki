@@ -27,6 +27,6 @@ To set a variable, you have two main ways:
 
 `pirateSpeak = o:'ahoy!'`
 
-`set { pirateSpeak
+```set { pirateSpeak
     o:'ahoy!'
-}`
+}```
