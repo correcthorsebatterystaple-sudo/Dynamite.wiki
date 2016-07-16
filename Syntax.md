@@ -2,7 +2,7 @@
 In DeviousYarn, everything is a function; strings are functions, numbers are functions, functions are functions, everything. Functions can be called in a multitude of ways. Lets make like Lindsay Lohan and run over them real quick.
 
 ### By Themselves
-A function without argument is both the most common and the loneliest type of function. The syntax is simple and useful, but it breaks the poor little function's heart.
+A function without an argument is both the most common and the loneliest type of function. The syntax is simple and useful, but it breaks the poor little function's heart.
 To call a function without an argument, simply type: 
 * `functionName`
 
