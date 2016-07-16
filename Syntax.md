@@ -1,0 +1,1 @@
+In DeviousYarn, everything is a function.
