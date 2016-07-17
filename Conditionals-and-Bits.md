@@ -1,0 +1,56 @@
+# Bits and Booleans
+In DeviousYarn, bits are represented using two keywords: on and off.
+
+# Conditionals
+In DeviousYarn, conditionals are just another function. We're going to learn all of them, and we're going to do it fast, okay? 
+
+### `if` or `?`
+The `if` or `?` conditional allows you to check the value of a bit, which is the first argument, and if it's set to `on`, run through a list of statements and evaluate them. Lets take a look at a simple example. 
+
+```
+if { divisible(6 3)
+   out : 'Everything is working as planned' }
+```
+
+### `elf` or `-?`
+The `elf` or `-?` conditional, if the last conditional was evaluated and evaluated to false, will then function like an `if` statement.
+
+```
+if  { divisible(6 5)
+   out : 'Six is not divisible by five.' }
+elf { divisible(6 3)
+   out : 'Six is divisible by three.' }
+```
+
+### `alf` or `&?`
+The `alf` or `&?` conditional, if the last conditional was used, will also be used. This is the opposite of the `elf`.
+
+```
+if  { divisible(6 2)
+   out : 'Six is divisible by two.' }
+alf { divisible(6 3)
+   out : 'Six is also divisible by three.' }
+```
+
+### `else` or `--`
+The `else` or `--` conditional does not check a bit value. It simply runs if no proceeding conditionals did.
+
+```
+if   { divisible(6 5)
+   out : 'Is six divisible by five?' }
+else {
+   out : 'It seems not.' }
+```
+
+### `also` or `&&`
+The `also` or `&&` conditional does not check a bit value either. It simply runs if the proceeding conditionals also did. What you might ask yourself is "Why would I need that when I can simply put my statements in the last conditional?" There are many uses for the also conditional, but here is a simple one.
+
+```
+if   { divisible(6 2)
+   out : 'Is six divisible by two?' }
+
+out : 'This statement will always run.'
+
+also {
+   out : 'It seems so.' }
+```
