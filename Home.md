@@ -6,4 +6,4 @@ String Manipulation. The DeviousYarn interpreter lies somewhere on the line
 between line editor and programming language interpreter.
 
 ## Looking to learn DeviousYarn?
-[Start Here!](/Syntax)
+[Start Here!](Syntax)
