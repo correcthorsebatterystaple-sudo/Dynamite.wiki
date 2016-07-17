@@ -1,5 +1,14 @@
 # Bits and Booleans
-In DeviousYarn, bits are represented using two keywords: on and off.
+In DeviousYarn, bits are represented using two keywords: on and off. Bits can be operated on using a few simple functions. 
+
+### Boolean `not` or `!` operator
+The `not` operator takes one argument, and returns the opposite of it. This means `not:on` is the same as `off`.
+
+### Boolean `or`
+The `or` operator takes a multitude of arguments and returns `on` if any of the arguments evaluate to `on`.
+
+### Boolean `and` 
+The `or` operator takes a multitude of arguments and only returns `on` if every single argument within it does not evaluate to `off`.
 
 # Conditionals
 In DeviousYarn, conditionals are just another function. We're going to learn all of them, and we're going to do it fast, okay? 
