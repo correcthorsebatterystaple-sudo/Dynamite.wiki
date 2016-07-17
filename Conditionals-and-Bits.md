@@ -13,7 +13,7 @@ if { divisible(6 3)
 ```
 
 ### `elf` or `-?`
-The `elf` or `-?` conditional, if the last conditional was evaluated and evaluated to false, will then function like an `if` statement.
+The `elf` or `-?` conditional, if the last conditional was evaluated and evaluated to false, will then function like an `if` statement. 🎄 🎅 ⛄
 
 ```
 if  { divisible(6 5)
