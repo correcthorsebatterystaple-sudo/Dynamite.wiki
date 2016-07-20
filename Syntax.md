@@ -28,6 +28,12 @@ To set a variable, you have two main ways:
 
 `set { pirateSpeak o:'ahoy!' }`
 
+Additionally, there is also a function which allows you to lazily set variables. What this does, is effectively assigns a function tree to a variable without actually evaluating it, allowing you to evaluate it later when it is called. 
+
+`lazySet { pirateSpeak o:'ahoy!'}`
+
+Now when you call `pirateSpeak`, it prints 'ahoy' instead of returning it.
+
 # Strings
 As you've seen a bit earlier, DeviousYarn makes strings as easy as 123ABC. 
 There are two ways syntactically to write strings. 
