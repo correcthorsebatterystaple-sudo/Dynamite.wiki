@@ -18,8 +18,34 @@ Here are a few examples:
 * `functionName(statements)`
 * `functionName[statements]`
 
+### Function Definitions
+Function definitions are one of the few things done in DeviousYarn through syntax and not via another function, but it can be if you prefer. 
+
+To define a function, you can pick between any of these ways:
+
+The C and JS inspired way.
+
+```
+f(x) = {
+    print('Your input was ' x '.\n')
+    return:x
+}
+```
+
+The Ocaml inspired way.
+
+`f(x) = return:sum(x 2)`
+
+The Scheme and Clojure inspired way.
+
+```
+defun{ f(x)
+    return:sum(x 2)
+}
+```
+
 ### Setting Variables
-Setting variables is one of the few things done in DeviousYarn through syntax and not via another function, but it can be if you prefer. 
+Setting variables is much like defining a function. 
 
 To set a variable, you have two main ways:
 
@@ -31,7 +57,7 @@ Additionally, there is also a function which allows you to lazily set variables.
 
 `lazySet { pirateSpeak o:'ahoy!'}`
 
-Now when you call `pirateSpeak`, it prints 'ahoy' instead of returning it.
+Now when you call `pirateSpeak`, it prints 'ahoy' and returns it.
 
 # Strings
 As you've seen a bit earlier, DeviousYarn makes strings as easy as 123ABC. 
