@@ -17,7 +17,6 @@ Here are a few examples:
 * `functionName{statements}`
 * `functionName(statements)`
 * `functionName[statements]`
-* `functionName f statements j`
 
 ### Setting Variables
 Setting variables is one of the few things done in DeviousYarn through syntax and not via another function, but it can be if you prefer. 
