@@ -19,7 +19,7 @@ Here are a few examples:
 * `functionName[statements]`
 
 ### Function Definitions
-Function definitions are one of the few things done in DeviousYarn through syntax and not via another function, but it can be if you prefer. 
+Function definitions are one of the few things done in DeviousYarn through syntax and not via another function,but like all syntax in DeviousYarn, it's just syntactic sugar for a function call anyways.
 
 To define a function, you can pick between any of these ways:
 
