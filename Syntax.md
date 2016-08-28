@@ -19,7 +19,7 @@ Here are a few examples:
 * `functionName[statements]`
 
 ### Function Definitions
-Function definitions are one of the few things done in DeviousYarn through syntax and not via another function,but like all syntax in DeviousYarn, it's just syntactic sugar for a function call anyways.
+Function definitions are one of the few things done in DeviousYarn through syntax and not via another function, but like all syntax in DeviousYarn, it's just syntactic sugar for a function call anyways.
 
 To define a function, you can pick between any of these ways:
 
@@ -36,7 +36,7 @@ The Ocaml inspired way.
 
 `f(x) = return:sum(x 2)`
 
-The Scheme and Clojure inspired way.
+The Scheme and Clojure inspired way, aka the 'Real' way.
 
 ```
 defun{ f(x)
