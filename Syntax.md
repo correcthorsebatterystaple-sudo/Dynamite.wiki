@@ -1,5 +1,5 @@
 # Functions
-In DeviousYarn, everything is a function; strings are functions, numbers are functions, functions are functions, everything. Functions can be called in a multitude of ways. Lets make like Lindsay Lohan and run over them real quick.
+In DeviousYarn, everything is a function; strings are functions, numbers are functions, functions are functions, everything. This isn't because I have some desire to make a functional programming language, but just because it's the most minimal way to implement an Abstract Syntax Tree. Functions can be called in a multitude of ways. Lets make like Lindsay Lohan and run over them real quick.
 
 ### By Themselves
 A function without an argument is both the most common and the loneliest type of function. The syntax is simple and useful, but it breaks the poor little function's heart.
