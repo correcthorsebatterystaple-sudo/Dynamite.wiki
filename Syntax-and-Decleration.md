@@ -14,9 +14,9 @@ To call a monogamous function, simply type:
 ### With Multiple Arguments
 Functions can be called polygamously in a multitude of ways. 
 Here are a few examples:
-* `functionName{statements}`
-* `functionName(statements)`
-* `functionName[statements]`
+* `functionName{argument argument}`
+* `functionName(argument argument)`
+* `functionName[argument argument]`
 
 ### As Infix Left-to-Right Functions
 Through the magic of DeviousYarn, any function has the potential to be an infix function. You don't need to modify the function, simply call it using a pair of tokens. 
