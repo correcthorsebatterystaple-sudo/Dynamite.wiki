@@ -18,7 +18,7 @@ Here are a few examples:
 * `functionName(argument argument)`
 * `functionName[argument argument]`
 
-### As Infix Left-to-Right Functions
+### With Infix Fang Notation
 Through the magic of DeviousYarn, any function has the potential to be an infix function. You don't need to modify the function, simply call it using a pair of tokens. 
 
 To call a function as infix, simply enclose the call inside of two `,`'s, and put the arguments to either side of it. If you call several of the same function in a row, it's arguments are all called inside one function, as opposed to nested. 
