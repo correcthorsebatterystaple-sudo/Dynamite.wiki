@@ -76,5 +76,5 @@ cond {
    if { divisible(10 2)
       x = divide(10 2) }
 }
-print( x ' was divided!\n' )
+print( x ' was the result of the divide.\n' )
 ```
