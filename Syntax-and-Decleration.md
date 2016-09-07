@@ -18,6 +18,18 @@ Here are a few examples:
 * `functionName(statements)`
 * `functionName[statements]`
 
+### As Infix Left-to-Right Functions
+Through the magic of DeviousYarn, any function has the potential to be an infix function. You don't need to modify the function, simply call it using a pair of tokens. 
+
+To call a function as infix, simply enclose the call inside of two `,`'s, and put the arguments to either side of it. If you call several of the same function in a row, it's arguments are all called inside one function, as opposed to nested. 
+
+Here are a few examples:
+* `, 2 times 9 plus 3 ,`
+* `, 3 plus 9 times 2 ,`
+* `, 'Fuck yourself, idiot!' $ 'Fuck' $ 'Fudge' $ 'idiot' $ 'doofus' ,`
+
+Note, the order of operations aren't a thing in DeviousYarn. They just confuse. Read infix math like a word problem. 
+
 ### Function Definitions
 Function definitions are one of the few things done in DeviousYarn through syntax and not via another function, but like all syntax in DeviousYarn, it's just syntactic sugar for a function call anyways.
 
