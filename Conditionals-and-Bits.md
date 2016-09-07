@@ -71,8 +71,10 @@ Now, this one might be a little bit weird to most programmers, but you'll learn 
 cond {
    if { divisible(30 4)
       x = divide(30 4) }
+
    if { divisible(9 3)
       x = divide(9 3) }
+
    if { divisible(10 2)
       x = divide(10 2) }
 }
