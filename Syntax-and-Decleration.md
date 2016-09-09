@@ -27,6 +27,7 @@ Here are a few examples:
 * `, 2 times 9 plus 3 ,`
 * `, 3 plus 9 times 2 ,`
 * `, 'Fuck yourself, idiot!' $ 'Fuck' $ 'Fudge' $ 'idiot' $ 'doofus' ,`
+* `, 3 times 3 is 9 ? print:'Hello, world! \n' ,`
 
 Note, the order of operations aren't a thing in DeviousYarn. They just confuse. Read infix math like a word problem. 
 
