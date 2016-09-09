@@ -19,7 +19,7 @@ Here are a few examples:
 * `functionName[argument argument]`
 
 ### With Infix Fang Notation
-Through the magic of DeviousYarn, any function has the potential to be an infix function. You don't need to modify the function, simply call it using a pair of tokens. 
+Through the magic of DeviousYarn, any function has the potential to be an infix function. You don't need to modify the function, simply call it using a pair of tokens. If you ever think to yourself "Man, infix fangs are lame", remember that infix fangs are the reason you never have to use commas after arguments or semicolons at the end of statements.
 
 To call a function as infix, simply enclose the call inside of two `,`'s, and put the arguments to either side of it. If you call several of the same function in a row, it's arguments are all called inside one function, as opposed to nested. 
 
