@@ -73,7 +73,7 @@ Additionally, there is also a function which allows you to lazily set variables.
 Now when you call `pirateSpeak`, it prints 'ahoy' and returns it.
 
 # String Literals
-As you've seen a bit earlier, DeviousYarn makes strings as easy as 123ABC. (It's funny because alphanumerics)
+As you've seen a bit earlier, DeviousYarn makes strings as easy as 123ABC.
 There are two ways syntactically to write string literals. 
 
 ### Double Quotes
