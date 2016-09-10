@@ -38,6 +38,9 @@ if { divisible(6 3)
    out : 'Everything is working as planned' }
 ```
 
+### - NOTE - 
+The `elf`, `alf`, `else`, and `also` conditionals in DeviousYarn are not statements. They are individual expressions. The conditionals inter-communicate in a `long distance` way. This means you can call an `if` from one function, then an `elf` from another, or even asynchronously call an `if` and an `elf`. If you want a less abstract, more procedural-friendly way of using conditionals, you should really REALLY be using the `condition` or `cond` function.
+
 ### `elf` or `-?`
 The `elf` or `-?` conditional, if the last conditional was evaluated and evaluated to false, will then function like an `if` statement. 🎄 🎅 ⛄
 
