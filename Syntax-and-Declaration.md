@@ -72,9 +72,9 @@ Additionally, there is also a function which allows you to lazily set variables.
 
 Now when you call `pirateSpeak`, it prints 'ahoy' and returns it.
 
-# Strings
-As you've seen a bit earlier, DeviousYarn makes strings as easy as 123ABC. 
-There are two ways syntactically to write strings. 
+# String Literals
+As you've seen a bit earlier, DeviousYarn makes strings as easy as 123ABC. (It's funny because alphanumerics)
+There are two ways syntactically to write string literals. 
 
 ### Double Quotes
 A double quote allows you to start a string with a single quotation mark, and end it with a line break or an End of File, like this:
