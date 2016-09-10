@@ -13,6 +13,23 @@ The `or` operator takes a multitude of arguments and only returns `on` if every 
 # Conditionals
 In DeviousYarn, conditionals are just another function. We're going to learn all of them, and we're going to do it fast, okay? 
 
+### `cond` or `condition`
+Now, this one might be a little bit weird to most programmers, but you'll learn to love it. This function, based on the LISP function of the same name, continues to evaluate every argument until one of them returns an `on`. If none of the arguments return `on`, an error is thrown. You'll see a function called `any` later which works kind of like the `cond` function. 
+
+```
+cond {
+   if { divisible(30 4)
+      x = divide(30 4) }
+
+   if { divisible(9 3)
+      x = divide(9 3) }
+
+   if { divisible(10 2)
+      x = divide(10 2) }
+}
+print( x ' was the result of the divide.\n' )
+```
+
 ### `if` or `?`
 The `if` or `?` conditional allows you to check the value of a bit, which is the first argument, and if it's set to `on`, run through a list of statements and evaluate them. Lets take a look at a simple example. 
 
@@ -62,21 +79,4 @@ out : 'This statement will always run.'
 
 also {
    out : 'It seems so.' }
-```
-
-### `cond` or `condition`
-Now, this one might be a little bit weird to most programmers, but you'll learn to love it. This function, based on the LISP function of the same name, continues to evaluate every argument until one of them returns an `on`. If none of the arguments return `on`, an error is thrown. You'll see a function called `any` later which works kind of like the `cond` function. 
-
-```
-cond {
-   if { divisible(30 4)
-      x = divide(30 4) }
-
-   if { divisible(9 3)
-      x = divide(9 3) }
-
-   if { divisible(10 2)
-      x = divide(10 2) }
-}
-print( x ' was the result of the divide.\n' )
 ```
